@@ -3,6 +3,8 @@ import { Play } from "lucide-react";
 export const WATCH_URL =
   "https://millions.co/simon-marcus-mma/streams/sfl-1-mma-muay-thai-jui-jitsu-cage";
 
+export const  DOWNLOAD_TARGET_URL="https://cdn.millions.co/streams/bf370936-d2d0-4123-a828-7fb9f4c6a348_1795912269000.mp4"
+
 export function WatchBanner() {
   return (
     <a
